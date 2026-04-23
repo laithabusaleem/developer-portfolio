@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "portfolio-cms",
+    "name": "Developer portfolio + MDX CMS",
+    "description": "A fast marketing site with Postgres-backed posts, admin editor, RSS, and SEO metadata built for Vercel.",
+    "tags": ["Next.js", "TypeScript", "MDX", "Postgres"],
+    "github": "https://github.com",
+    "live": "https://vercel.com",
+    "screenshots": ["/projects/placeholder.svg"]
+  },
+  {
+    "slug": "design-system",
+    "name": "UI kit",
+    "description": "Accessible components with dark mode, focus states, and documentation shipped as MDX.",
+    "tags": ["React", "Tailwind", "A11y"],
+    "github": "https://github.com",
+    "live": "https://example.com",
+    "screenshots": ["/projects/placeholder.svg"]
+  }
+]
